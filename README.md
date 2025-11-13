@@ -1,5 +1,9 @@
 # 📸 Meme Generator
 
+### 🖼️ Live Demo:
+
+https://meme-generator-psi-bice.vercel.app/
+
 A fun, interactive meme generator built with **React**, featuring real-time API integration, controlled components, and dynamic state updates. Users can create custom memes by adding top/bottom text and generating random meme images pulled from the Imgflip API.
 
 ---
